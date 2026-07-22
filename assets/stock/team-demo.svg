@@ -1,0 +1,17 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="40" fill="#0A0A0A"/>
+  <rect x="90" y="90" width="1020" height="620" rx="34" fill="#111111" stroke="#2A2A2A" stroke-width="3"/>
+  <rect x="140" y="150" width="300" height="220" rx="24" fill="#1A1A1A"/>
+  <circle cx="290" cy="238" r="70" fill="#D62828"/>
+  <circle cx="290" cy="244" r="38" fill="#F4C38E"/>
+  <rect x="218" y="318" width="144" height="16" rx="8" fill="#FF4D4D"/>
+  <rect x="218" y="346" width="110" height="12" rx="6" fill="#666"/>
+  <rect x="500" y="150" width="560" height="220" rx="24" fill="#151515"/>
+  <rect x="540" y="200" width="180" height="120" rx="20" fill="#24B35F"/>
+  <rect x="740" y="200" width="180" height="120" rx="20" fill="#D62828"/>
+  <rect x="940" y="200" width="80" height="120" rx="20" fill="#FFB703"/>
+  <rect x="140" y="430" width="920" height="220" rx="24" fill="#181818"/>
+  <circle cx="260" cy="540" r="62" fill="#24B35F"/>
+  <circle cx="600" cy="540" r="62" fill="#D62828"/>
+  <circle cx="940" cy="540" r="62" fill="#FFB703"/>
+</svg>
